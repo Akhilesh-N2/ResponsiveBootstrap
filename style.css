@@ -1,0 +1,31 @@
+.homeHeading{
+    font-size: 70px;
+}
+
+.homePara{
+    font-size: 30px;
+}
+
+.shoe{
+    margin-top: 90px;
+    margin-left: 150px;
+}
+
+.kidsHeading{
+    font-size: 50px;
+    margin-top: 250px;
+}
+
+.kidsPara{
+    font-size: 20px;
+}
+
+
+.endingLogo{
+    font-size: 70px;
+}
+
+.footerBox{
+    background-color: rgba(249, 220, 205, 0.351);
+}
+
